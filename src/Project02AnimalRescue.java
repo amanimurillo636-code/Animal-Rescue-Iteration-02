@@ -110,6 +110,28 @@ public class Project02AnimalRescue
 //After independently implementing and testing the Animal class,
 //add your completed Animal class below.
 
+// Storing name,species,weight and daily food amount
+
+class Animal
+{
+	private String name;
+	private String species;
+	private double weight;
+	private double dailyFoodAmount;
+
+
+	// actual animal object
+	// needs to be inside class
+	public Animal(String name,String species,double weight,double dailyFoodAmount) 
+	{
+		// this. saves the values passed into the animal object
+		this.name = name;
+		this.species = species;
+		this.weight = weight;
+		this.dailyFoodAmount = dailyFoodAmount;
+		
+	}
+}
 //================= RESCUE CENTER CLASS =================
 //After independently implementing and testing each RescueCenter
 //method, add your completed RescueCenter class below.
