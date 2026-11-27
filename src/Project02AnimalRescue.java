@@ -9,10 +9,14 @@ import java.util.Scanner;
  * Description: Animal Rescue Center Analysis - Iteration 02
  */
 
+// java doc comments start with an @
+
+
 public class Project02AnimalRescue
 {
 	public static void main(String[] args)
 	{
+		
 		displayProgramSummary();
 
 		// ===== TEST 1 =====
@@ -117,21 +121,62 @@ class Animal
 	private String name;
 	private String species;
 	private double weight;
-	private double dailyFoodAmount;
+	private double DailyFoodAmount;
 
 
 	// actual animal object
 	// needs to be inside class
-	public Animal(String name,String species,double weight,double dailyFoodAmount) 
+	public Animal(String name,String species,double weight,double DailyFoodAmount) 
 	{
 		// this. saves the values passed into the animal object
 		this.name = name;
 		this.species = species;
 		this.weight = weight;
-		this.dailyFoodAmount = dailyFoodAmount;
+		this.DailyFoodAmount = DailyFoodAmount;
 		
 	}
+	
+	/* gives access to name
+	 * 
+	 * @return name
+	 */
+	
+	public String getName()
+	{
+		return name;
+	}
+	
+	/* gives access to species
+	 * 
+	 * @return species
+	 */
+	
+	public String getSpecies()
+	{
+		return species;
+	}
+	
+	/* gives access to weight
+	 * 
+	 * @return weight
+	 */
+	
+	public double getWeight()
+	{
+		return weight;
+	}
+	
+	/*  gives access to dailyFoodAmount
+	 * 
+	 * @return dailyFoodAmout
+	 */
+	
+	public double getDailyFoodAmount()
+	{
+		return DailyFoodAmount;
+	}
 }
+
 //================= RESCUE CENTER CLASS =================
 //After independently implementing and testing each RescueCenter
 //method, add your completed RescueCenter class below.
