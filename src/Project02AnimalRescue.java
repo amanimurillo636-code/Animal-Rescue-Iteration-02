@@ -166,7 +166,7 @@ class Animal
 		return weight;
 	}
 	
-	/*  gives access to dailyFoodAmount
+	/* gives access to dailyFoodAmount
 	 * 
 	 * @return dailyFoodAmout
 	 */
@@ -174,6 +174,44 @@ class Animal
 	public double getDailyFoodAmount()
 	{
 		return DailyFoodAmount;
+	}
+	
+	/* calculates weekly amount of food per animal
+	 * 
+	 * @ return weeklyFood
+	 */
+	public double calculateWeeklyFood()
+	{
+		double weeklyFood = DailyFoodAmount * 7;
+		
+		return weeklyFood;
+	}
+	
+	public String determineWeightCategory()
+	{
+		String category;
+		
+		if (weight >= 100)
+		{
+			category = "Extra Large";
+		}
+		
+		else if (weight >= 50) 
+		{
+			category = "Large";
+		}
+		
+		else if (weight >= 20)
+		{
+			category = "Medium";
+		}
+		
+		else 
+		{
+			category = "Small";
+		}
+		
+		return category;
 	}
 }
 
