@@ -281,9 +281,7 @@ class RescueCenter
 		return animalCount;
 	}
 	
-	/* adds an animal to rescue if their is room
-	 * 
-	 */
+	// adds an animal to rescue if their is room
 	
 	public void addAnimal(Animal animal) 
 	{
@@ -299,5 +297,31 @@ class RescueCenter
 		{
 			System.out.println(rescueName + " is full. Can't add: " + animal.getName());
 		}
-	}
+	}	
+		
+		
+		// displays rescue information and all animals
+		 
+	public void displayAnimalResults() 
+		{
+			System.out.println(rescueName + "Animal Summary: ");
+			
+			System.out.println("Rescue Name: " + rescueName);
+			System.out.println("Maximum number of animals: " + animals.length);
+			System.out.println("Current number of animals: " + animalCount);
+		
+		
+			for(int i = 0; i < animalCount; i++) 
+			{
+				animals[i].displayAnimalAnalysis();
+			
+				System.out.println("------------------------");
+			}
+		
+		
+		}
+	
+		
+	
+	
 }
