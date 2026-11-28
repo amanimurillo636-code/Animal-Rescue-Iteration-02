@@ -235,3 +235,49 @@ class Animal
 //After independently implementing and testing each RescueCenter
 //method, add your completed RescueCenter class below.
 
+/* Stores animals
+ * 
+ */
+
+class RescueCenter 
+{
+	private String rescueName;
+	private Animal [] animals;
+	private int animalCount;
+	
+	
+	
+	
+	
+	public RescueCenter(String rescueName, int maxAnimals)
+	{
+		this.rescueName = rescueName;
+		
+		// maxAnimals will be the array size
+		animals = new Animal[maxAnimals];
+		
+		animalCount = 0;
+		
+	}
+	
+	/* gives access to rescueName
+	 * 
+	 * @return rescueName
+	 */
+	
+	public String getRescueName() 
+	{
+		return rescueName;
+	}
+	
+	
+	/* gives access to animalCount
+	 * 
+	 * @return animalCount
+	 */
+	
+	public int getAnimalCount() 
+	{
+		return animalCount;
+	}
+}
