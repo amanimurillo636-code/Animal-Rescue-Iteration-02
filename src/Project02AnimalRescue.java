@@ -154,7 +154,7 @@ class Animal
 	public String getSpecies()
 	{
 		return species;
-	}
+	} 
 	
 	/* gives access to weight
 	 * 
@@ -164,7 +164,7 @@ class Animal
 	public double getWeight()
 	{
 		return weight;
-	}
+	} 
 	
 	/* gives access to dailyFoodAmount
 	 * 
@@ -216,7 +216,8 @@ class Animal
 		}
 		
 		return category;
-	}
+	}// end of method
+	
 	
 	public void displayAnimalAnalysis() 
 	{
@@ -227,9 +228,9 @@ class Animal
 		System.out.printf("Daily food amount: %.2f cups%n", dailyFoodAmount);
 		System.out.printf("Weekly food amount: %.2f cups%n", calculateWeeklyFood());
 
-	}
+	}// end of method
 	
-}
+} //end of animal class
 
 //================= RESCUE CENTER CLASS =================
 //After independently implementing and testing each RescueCenter
@@ -258,7 +259,7 @@ class RescueCenter
 		
 		animalCount = 0;
 		
-	}
+	} // end of method
 	
 	/* gives access to rescueName
 	 * 
@@ -297,13 +298,13 @@ class RescueCenter
 		{
 			System.out.println(rescueName + " is full. Can't add: " + animal.getName());
 		}
-	}	
+	}// end of method
 		
 		
-		// displays rescue information and all animals
+	// displays rescue information and all animals
 		 
 	public void displayAnimalResults() 
-		{
+	{
 			System.out.println("");
 			System.out.println(rescueName + " Animal Summary: ");
 			
@@ -320,10 +321,46 @@ class RescueCenter
 				System.out.println("------------------------");
 			}
 		
+	}
+	
+	/* calculates the combined weekly total of all animals
+	 * 	
+	 * @return totalWeeklyFood
+	 */
+	
+	public double calculatetotalWeeklyFood() 
+	{
+		double totalWeeklyFood = 0;
 		
+		for (int i = 0; i < animalCount; i++) 
+		{
+			totalWeeklyFood = totalWeeklyFood + animals[i].calculateWeeklyFood();
 		}
-	
 		
+		return totalWeeklyFood;
+		
+	}// end of method
+	
+	/* calculates the average amount of daily food
+	 * 
+	 * @return average
+	 */
+	
+	public double calculateAverageDailyFood()
+	{
+		double totalDailyFood = 0;
+		
+		for (int i = 0; i < animalCount; i++) 
+		{
+			totalDailyFood = totalDailyFood + animals[i].getDailyFoodAmount();
+		}
+		
+		double average = totalDailyFood / animalCount;
+		
+		return average;
+	}// end of method
 	
 	
-}
+	
+	
+}// end of Rescue class
