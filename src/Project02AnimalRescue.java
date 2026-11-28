@@ -246,10 +246,6 @@ class RescueCenter
 	private Animal [] animals;
 	private int animalCount;
 	
-	
-	
-	
-	
 	public RescueCenter(String rescueName, int maxAnimals)
 	{
 		this.rescueName = rescueName;
@@ -260,6 +256,7 @@ class RescueCenter
 		animalCount = 0;
 		
 	} // end of method
+	
 	
 	/* gives access to rescueName
 	 * 
@@ -339,7 +336,9 @@ class RescueCenter
 		
 		return totalWeeklyFood;
 		
+		
 	}// end of method
+	
 	
 	/* calculates the average amount of daily food
 	 * 
@@ -358,7 +357,9 @@ class RescueCenter
 		double average = totalDailyFood / animalCount;
 		
 		return average;
+		
 	}// end of method
+	
 	
 	//displays animals have a daily food at or above the average
 	
@@ -366,12 +367,15 @@ class RescueCenter
 	{
 		System.out.println("Animals eating the average daily food amount or more: ");
 		
-		for (int i = 0; i > animalCount; i++) 
+		for (int i = 0; i < animalCount; i++) 
 		{
-			System.out.printf(animals[i].getName(), animals[i].getDailyFoodAmount());
+			if (animals[i].getDailyFoodAmount() >= average) 
+			{
+				System.out.printf("%s: %.2f cups%n", animals[i].getName(), animals[i].getDailyFoodAmount());
+			}
 			
 		}
-	}
+	}// end of method
 
 	
 	
