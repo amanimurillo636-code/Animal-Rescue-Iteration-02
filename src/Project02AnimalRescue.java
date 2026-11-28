@@ -376,6 +376,28 @@ class RescueCenter
 			
 		}
 	}// end of method
+	
+	
+	// writes to a file
+	
+	public void writeAnimalsToFile(String fileName) throws FileNotFoundException 
+	{
+		
+		File outputFile = new File (fileName);
+		PrintWriter fileWriter = new PrintWriter(outputFile);
+		
+		fileWriter.println("========== Animal " + rescueName + " Summary ==========");
+		fileWriter.println("");
+		
+		fileWriter.println("Rescue Name: " + rescueName);
+		fileWriter.println("Maximum number of animals: " + animals.length);
+		fileWriter.println("Current number of animals: " + animalCount);
+		System.out.println("Results written to file: " + outputFile.getAbsolutePath());
+		
+		fileWriter.close();
+		
+		
+	}// end of method
 
 	
 	
