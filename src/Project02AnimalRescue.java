@@ -325,7 +325,7 @@ class RescueCenter
 	 * @return totalWeeklyFood
 	 */
 	
-	public double calculatetotalWeeklyFood() 
+	public double calculateTotalWeeklyFood() 
 	{
 		double totalWeeklyFood = 0;
 		
@@ -363,7 +363,7 @@ class RescueCenter
 	
 	//displays animals have a daily food at or above the average
 	
-	public void displayAnimalAtOrAboveAverageDailyFood(double average) 
+	public void displayAnimalsAtOrAboveAverageDailyFood(double average) 
 	{
 		System.out.println("Animals eating the average daily food amount or more: ");
 		
@@ -412,7 +412,7 @@ class RescueCenter
 		fileWriter.println("");
 		fileWriter.println("========== " + rescueName + " Food Analysis ==========");
 		fileWriter.println("Total number of animals: " + animalCount);
-		fileWriter.printf("Total weekly food required: %.2f cups%n", calculatetotalWeeklyFood());
+		fileWriter.printf("Total weekly food required: %.2f cups%n", calculateTotalWeeklyFood());
 		
 		double average = calculateAverageDailyFood();
 		
