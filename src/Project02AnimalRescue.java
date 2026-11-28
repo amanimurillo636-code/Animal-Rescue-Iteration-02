@@ -360,7 +360,19 @@ class RescueCenter
 		return average;
 	}// end of method
 	
+	//displays animals have a daily food at or above the average
 	
+	public void displayAnimalAtOrAboveAverageDailyFood(double average) 
+	{
+		System.out.println("Animals eating the average daily food amount or more: ");
+		
+		for (int i = 0; i > animalCount; i++) 
+		{
+			System.out.printf(animals[i].getName(), animals[i].getDailyFoodAmount());
+			
+		}
+	}
+
 	
 	
 }// end of Rescue class
