@@ -121,7 +121,7 @@ class Animal
 	private String name;
 	private String species;
 	private double weight;
-	private double DailyFoodAmount;
+	private double dailyFoodAmount;
 
 
 	// actual animal object
@@ -132,7 +132,7 @@ class Animal
 		this.name = name;
 		this.species = species;
 		this.weight = weight;
-		this.DailyFoodAmount = DailyFoodAmount;
+		this.dailyFoodAmount = DailyFoodAmount;
 		
 	}
 	
@@ -173,7 +173,7 @@ class Animal
 	
 	public double getDailyFoodAmount()
 	{
-		return DailyFoodAmount;
+		return dailyFoodAmount;
 	}
 	
 	/* calculates weekly amount of food per animal
@@ -182,11 +182,15 @@ class Animal
 	 */
 	public double calculateWeeklyFood()
 	{
-		double weeklyFood = DailyFoodAmount * 7;
+		double weeklyFood = dailyFoodAmount * 7;
 		
 		return weeklyFood;
 	}
 	
+	/* categorizes animals based on weight
+	 * 
+	 * @return category
+	 */
 	public String determineWeightCategory()
 	{
 		String category;
@@ -213,6 +217,18 @@ class Animal
 		
 		return category;
 	}
+	
+	public void displayAnimalAnalysis() 
+	{
+		System.out.println("Name: " + name);
+		System.out.println("Species: " + species);
+		System.out.printf("Weight: %.1f lbs%n", weight );
+		System.out.println("Weight category: " + determineWeightCategory());
+		System.out.printf("Daily food amount: %.2f cups%n", dailyFoodAmount);
+		System.out.printf("Weekly food amount: %.2f cups%n", calculateWeeklyFood());
+
+	}
+	
 }
 
 //================= RESCUE CENTER CLASS =================
