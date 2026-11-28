@@ -304,11 +304,13 @@ class RescueCenter
 		 
 	public void displayAnimalResults() 
 		{
-			System.out.println(rescueName + "Animal Summary: ");
+			System.out.println("");
+			System.out.println(rescueName + " Animal Summary: ");
 			
 			System.out.println("Rescue Name: " + rescueName);
 			System.out.println("Maximum number of animals: " + animals.length);
 			System.out.println("Current number of animals: " + animalCount);
+			System.out.println("");
 		
 		
 			for(int i = 0; i < animalCount; i++) 
