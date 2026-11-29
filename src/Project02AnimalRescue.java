@@ -104,7 +104,7 @@ public class Project02AnimalRescue
 		System.out.println("Animal Rescue Center Analysis");
 		System.out.println("**************************************");
 		System.out.println("Reads animal information from a text file");
-		System.out.println("Displays each animal's weight category and weekly food");
+		System.out.println("Displays each animal's weight Category and weekly food");
 		System.out.println("Calculates average daily and total weekly food");
 		System.out.println("Writes rescue information and analysis to a file");
 	}
@@ -126,9 +126,11 @@ class Animal
 
 	// actual animal object
 	// needs to be inside class
+	
 	public Animal(String name,String species,double weight,double DailyFoodAmount) 
 	{
 		// this. saves the values passed into the animal object
+		
 		this.name = name;
 		this.species = species;
 		this.weight = weight;
@@ -180,6 +182,7 @@ class Animal
 	 * 
 	 * @ return weeklyFood
 	 */
+	
 	public double calculateWeeklyFood()
 	{
 		double weeklyFood = dailyFoodAmount * 7;
@@ -191,6 +194,7 @@ class Animal
 	 * 
 	 * @return category
 	 */
+	
 	public String determineWeightCategory()
 	{
 		String category;
@@ -224,7 +228,7 @@ class Animal
 		System.out.println("Name: " + name);
 		System.out.println("Species: " + species);
 		System.out.printf("Weight: %.1f lbs%n", weight );
-		System.out.println("Weight category: " + determineWeightCategory());
+		System.out.println("Weight Category: " + determineWeightCategory());
 		System.out.printf("Daily food amount: %.2f cups%n", dailyFoodAmount);
 		System.out.printf("Weekly food amount: %.2f cups%n", calculateWeeklyFood());
 
@@ -293,7 +297,7 @@ class RescueCenter
 		
 		else
 		{
-			System.out.println(rescueName + " is full. Can't add: " + animal.getName());
+			System.out.println(rescueName + " is full. Can't add " + animal.getName());
 		}
 	}// end of method
 		
@@ -303,7 +307,7 @@ class RescueCenter
 	public void displayAnimalResults() 
 	{
 			System.out.println("");
-			System.out.println(rescueName + " Animal Summary: ");
+			System.out.println("========== Animal " + rescueName + " Summary ==========");
 			
 			System.out.println("Rescue Name: " + rescueName);
 			System.out.println("Maximum number of animals: " + animals.length);
@@ -365,7 +369,7 @@ class RescueCenter
 	
 	public void displayAnimalsAtOrAboveAverageDailyFood(double average) 
 	{
-		System.out.println("Animals eating the average daily food amount or more: ");
+		System.out.println("Animals at or above the average daily food amount: ");
 		
 		for (int i = 0; i < animalCount; i++) 
 		{
@@ -396,13 +400,14 @@ class RescueCenter
 		
 		
 		// writes information for stored animals
+		
 		for(int i = 0; i < animalCount; i++) 
 		{
 			fileWriter.println("");
 			fileWriter.println("Name: " + animals[i].getName());
 			fileWriter.println("Species: " + animals[i].getSpecies());
 			fileWriter.printf("Weight: %.1f lbs%n", animals[i].getWeight());
-			fileWriter.println(" Weight category: " + animals[i].determineWeightCategory());
+			fileWriter.println(" Weight Category: " + animals[i].determineWeightCategory());
 			fileWriter.printf("Daily food amount: %.2f cups%n", animals [i].getDailyFoodAmount());
 			fileWriter.printf("Weekly food amount: %.2f cups%n", animals[i].calculateWeeklyFood());
 			fileWriter.println("----------------------------------------");
