@@ -240,9 +240,7 @@ class Animal
 //After independently implementing and testing each RescueCenter
 //method, add your completed RescueCenter class below.
 
-/* Stores animals
- * 
- */
+// Stores animals
 
 class RescueCenter 
 {
@@ -365,7 +363,7 @@ class RescueCenter
 	}// end of method
 	
 	
-	//displays animals have a daily food at or above the average
+	// displays animals have a daily food at or above the average
 	
 	public void displayAnimalsAtOrAboveAverageDailyFood(double average) 
 	{
